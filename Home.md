@@ -9,4 +9,4 @@ If you have any requests or suggestions, please submit an improvement ticket. We
 
 Much <3 and props to both Vazkii and Algorithm for their awesome mods, as well as TLove for the inspiration.
 
-Best Regards from All of us on the ParardoxCoders modding team and Happy Crafting!
+Best Regards from all of us on the ParardoxCoders modding team and Happy Crafting!
